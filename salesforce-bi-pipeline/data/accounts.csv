@@ -1,0 +1,101 @@
+account_id,account_name,industry,account_type,annual_revenue,number_of_employees,country,created_date,last_modified_date,is_active
+ACCF4C70471E2E4493,Nova Solutions,Retail,Customer,12622146.76,2296,United States,2026-01-14,2026-07-07,True
+ACC3914483E15EC426,Nova Dynamics,Media,Competitor,2073242.63,1545,France,2025-10-10,2025-12-09,True
+ACC7CF400B45B74473,Peak Corp,Government,Prospect,21266231.14,7369,Netherlands,2024-04-27,2024-04-29,True
+ACC72BFA1F629234DA,Nexus Group,Retail,Prospect,8196235.24,5524,United States,2024-09-10,2024-10-04,True
+ACC67E280F5FCD6416,Orbit Dynamics,Retail,Customer,40452849.53,7537,United States,2025-04-02,2025-07-08,True
+ACC28D7CDAC20AA40E,Orbit Dynamics,Manufacturing,Customer,35376305.89,760,France,2025-01-25,2025-08-11,True
+ACC174613805C394F3,Peak Ltd,Financial Services,Customer,19316248.14,7438,Australia,2024-06-20,2024-08-01,True
+ACCD42723A847F04BC,Vertex Corp,Financial Services,Partner,30651984.78,2813,France,2024-10-31,2024-12-12,True
+ACC5689B95A8361449,Peak Corp,Energy,Prospect,42221170.05,926,France,2025-01-01,2025-01-10,True
+ACCBB8F61D7E5B3496,Vertex Solutions,Manufacturing,Prospect,45700238.15,9302,Australia,2025-05-15,2025-07-09,True
+ACC2F71EC59FD79421,Prism Technologies,Retail,Customer,7411700.82,9207,Netherlands,2025-05-10,2025-11-18,True
+ACC92B50DE63695414,Nexus Group,Manufacturing,Competitor,49867626.01,2276,Sweden,2025-11-18,2025-12-12,True
+ACC19FE8CB2A43D4ED,Crest Corp,Healthcare,Partner,39707928.54,6926,United States,2024-07-21,2024-10-28,True
+ACCB272A55F92354AE,Vertex Dynamics,Technology,Customer,34174028.81,1886,Netherlands,2025-07-23,2026-02-05,True
+ACC663BADCD3CE4422,Vertex Systems,Healthcare,Customer,22959323.46,4325,Germany,2024-07-23,2024-11-30,False
+ACCFD1C910A05124CC,Vertex Ltd,Government,Customer,30644025.47,2514,Australia,2025-12-31,2026-07-15,True
+ACCA10989B651F745B,Apex Dynamics,Energy,Customer,24685982.55,1842,Australia,2025-09-25,2025-12-13,True
+ACC4C279593C07A4CA,Nova Solutions,Education,Prospect,40893151.04,8737,Germany,2024-12-02,2025-01-04,True
+ACC42223C87FE10472,Crest Group,Government,Customer,43685435.53,6942,France,2025-10-14,2026-03-02,True
+ACC463E80E1917541E,Vertex Systems,Energy,Customer,22185954.15,8489,Sweden,2024-10-22,2024-11-22,True
+ACC80D313D14DC64A4,Orbit Solutions,Consulting,Prospect,27919115.36,9651,France,2024-06-04,2024-06-06,True
+ACC7E8D3A1FCF83439,Apex Technologies,Financial Services,Customer,45318290.64,5423,United States,2026-01-06,2026-05-18,True
+ACC1397057D64114C7,Prism Technologies,Government,Customer,7049436.51,9365,Sweden,2026-02-14,2026-04-18,True
+ACCF188011956B443C,Peak Solutions,Financial Services,Customer,33119646.1,5814,Canada,2025-05-21,2025-09-04,True
+ACC6B5162A3556D4DF,Nova Solutions,Media,Customer,36546572.63,1800,France,2024-05-25,2024-07-14,True
+ACCDC34907D25EA40E,Crest Systems,Healthcare,Prospect,14287984.66,4102,United States,2025-07-03,2025-10-25,True
+ACC40450BD1F1764E2,Nova Solutions,Government,Customer,41883365.46,1538,France,2025-10-15,2025-11-27,True
+ACCCCF452F82D2D4ED,Peak Ltd,Media,Prospect,45170921.84,2707,Canada,2025-08-05,2025-08-06,False
+ACC2E93B762849F45C,Prism Group,Media,Prospect,34981279.43,9115,Sweden,2024-12-27,2025-02-05,True
+ACCF3369C0357D3423,Apex Dynamics,Government,Customer,3517399.79,5148,United Kingdom,2024-11-08,2024-11-21,True
+ACC09606F4C6EDE407,Crest Solutions,Government,Prospect,4465517.53,3054,United States,2025-08-27,2026-01-27,True
+ACC315040D7EE5B42B,Nexus Solutions,Consulting,Customer,12687659.72,9750,United Kingdom,2024-11-26,2025-05-04,True
+ACCA36239DE6A31433,Orbit Group,Manufacturing,Customer,33651435.75,5157,France,2026-02-02,2026-04-11,True
+ACC07B640284F88422,Vertex Systems,Energy,Partner,46486407.42,1198,United Kingdom,2026-02-16,2026-06-14,True
+ACCB33082A4CE7845E,Nova Solutions,Government,Competitor,11051138.46,4355,Germany,2025-10-28,2026-01-26,True
+ACC18DF7A83E9BD421,Orbit Group,Healthcare,Partner,22190136.36,8910,Netherlands,2024-12-06,2025-05-12,False
+ACCE22721689C1D494,Apex Corp,Government,Customer,15319248.23,1707,Germany,2026-01-29,2026-04-07,True
+ACC31278FC57500454,Crest Group,Retail,Customer,30439076.44,5627,France,2024-07-18,2025-01-10,True
+ACCABC6F982F0FB4A3,Prism Group,Technology,Prospect,5068774.15,6949,Netherlands,2024-12-26,2025-01-07,True
+ACC22FC02F7F604485,Vertex Technologies,Education,Customer,27808180.85,7017,United Kingdom,2024-08-11,2024-09-09,True
+ACCC6261902BB1544B,Apex Ltd,Energy,Customer,29334223.54,2436,Canada,2024-08-30,2024-10-02,True
+ACC0C0496920CC34A2,Apex Group,Manufacturing,Customer,34262301.07,1694,Australia,2025-04-08,2025-10-25,True
+ACC38AE6F94B3B84F6,Crest Technologies,Healthcare,Customer,48822198.63,2910,Canada,2025-05-21,2025-05-28,True
+ACCEA06A6FAF25B4A3,Nexus Ltd,Manufacturing,Partner,13706882.62,1781,Canada,2025-03-06,2025-03-16,True
+ACC0CE2D674C605499,Peak Ltd,Education,Customer,17808092.01,3738,France,2024-11-13,2024-11-20,True
+ACC43E2010CBD3B4BB,Orbit Group,Financial Services,Prospect,48361010.65,4583,Australia,2025-05-13,2025-10-25,True
+ACCFEF0706F391C4B1,Orbit Solutions,Financial Services,Customer,43913401.37,4289,Germany,2026-02-24,2026-07-23,False
+ACC23D77D7D182A41D,Apex Solutions,Consulting,Prospect,22010906.05,5149,Canada,2024-12-27,2025-06-01,False
+ACCF2CA209FF4A048E,Nexus Dynamics,Manufacturing,Prospect,13108764.05,7154,United Kingdom,2024-07-27,2024-12-08,False
+ACCC514A309B1AE451,Peak Group,Media,Customer,3963703.65,5419,Australia,2025-10-03,2026-03-22,True
+ACC08403CCE60A1447,Vertex Corp,Media,Competitor,16646053.79,4854,Germany,2025-02-01,2025-03-23,True
+ACC6DC7920D865D4F3,Crest Dynamics,Consulting,Prospect,15397018.79,8987,United Kingdom,2025-04-23,2025-07-10,True
+ACC7243F34BA4C84B0,Orbit Systems,Education,Partner,22386910.07,3511,Sweden,2025-06-14,2025-12-20,True
+ACCD6FA5D0C97CC44A,Vertex Dynamics,Consulting,Partner,17091818.64,3858,Netherlands,2024-06-25,2024-08-22,True
+ACC8FA6044896BB49D,Apex Solutions,Manufacturing,Prospect,49204833.13,1203,Sweden,2024-08-28,2024-12-13,True
+ACCD47931F79D80408,Peak Corp,Media,Partner,24971669.87,4007,Germany,2025-11-10,2026-04-27,True
+ACCC3AE57FABC0142F,Nexus Technologies,Healthcare,Customer,40303437.88,8496,Sweden,2024-07-18,2024-07-31,True
+ACC35F371EBAB83472,Prism Technologies,Education,Customer,33545097.76,9167,Australia,2024-08-02,2025-02-12,True
+ACC4D332415D2A64D7,Nexus Ltd,Government,Customer,22572723.8,2617,Sweden,2025-12-18,2026-04-13,True
+ACC7DC2BDE4FAA446F,Vertex Ltd,Government,Customer,24487552.34,3929,Netherlands,2024-12-09,2025-04-01,True
+ACC02E7CB82417D460,Peak Group,Energy,Customer,16325623.64,8859,United States,2025-01-17,2025-02-22,True
+ACC43866FE19721400,Crest Corp,Manufacturing,Customer,3679328.11,6688,Australia,2025-04-27,2025-09-13,True
+ACC541F51DC8EFA46B,Peak Ltd,Media,Partner,19779102.23,9579,United Kingdom,2024-06-02,2024-12-15,True
+ACC6567A39A4663416,Apex Group,Retail,Customer,37797018.69,6875,France,2025-08-01,2025-12-04,True
+ACC19FA0DB31499470,Prism Solutions,Media,Customer,17138412.41,6634,Germany,2025-06-20,2025-10-18,False
+ACCE77D1DE3447A412,Apex Systems,Consulting,Prospect,28437403.16,454,United States,2025-12-28,2026-06-11,True
+ACC50B2CBE454754E7,Crest Solutions,Retail,Customer,19265641.28,3477,Sweden,2025-07-16,2025-10-08,True
+ACCC54443748DA1447,Vertex Ltd,Media,Partner,12987440.82,1351,Sweden,2025-04-23,2025-04-28,True
+ACC30F444F1B5FA4CD,Orbit Technologies,Financial Services,Customer,39171035.96,669,United Kingdom,2024-05-23,2024-07-26,True
+ACC79F400AC75C7495,Crest Technologies,Healthcare,Competitor,23941272.52,1884,France,2024-04-20,2024-08-18,True
+ACC0712EFA1770E445,Crest Dynamics,Consulting,Prospect,48204869.83,1886,Germany,2025-04-12,2025-07-01,True
+ACC1891219471C441E,Vertex Dynamics,Media,Customer,20134394.86,3259,United States,2024-04-26,2024-09-25,True
+ACC0F0111B8F432413,Peak Solutions,Retail,Customer,42589515.33,9847,United States,2026-01-02,2026-05-27,True
+ACC9941F5916FBE430,Nexus Corp,Energy,Partner,3913358.46,5600,United Kingdom,2025-03-21,2025-07-07,True
+ACC6554EB5D9E7848D,Nexus Group,Education,Prospect,35511777.86,7145,Germany,2024-07-17,2025-01-21,True
+ACCBB2C43326CF346C,Vertex Dynamics,Government,Prospect,38844751.79,7626,Canada,2026-01-26,2026-08-02,True
+ACC2F9081D1C7014B7,Peak Ltd,Financial Services,Prospect,14306948.34,7395,France,2025-02-24,2025-09-05,True
+ACC492782852D554F7,Nexus Group,Technology,Customer,24968171.93,5335,Germany,2025-12-15,2026-04-19,True
+ACC65E7C98D79E8457,Orbit Group,Consulting,Customer,35208595.64,4536,United Kingdom,2024-12-20,2025-05-02,False
+ACCE7B5A795097545D,Peak Corp,Media,Customer,24684603.42,3947,Sweden,2024-06-26,2024-12-09,True
+ACC0C1DE3E1C320417,Apex Solutions,Retail,Partner,11469021.82,3996,Netherlands,2025-07-02,2025-12-19,True
+ACCD8A4BAE1520345D,Orbit Systems,Government,Prospect,16874169.21,7444,Netherlands,2025-07-28,2025-10-15,True
+ACCF18CA2D2FFF0493,Peak Group,Financial Services,Customer,37272612.65,3043,France,2024-08-01,2024-09-26,True
+ACCB594BA6ABB56423,Vertex Solutions,Manufacturing,Customer,15164199.93,5922,Germany,2025-01-08,2025-03-27,True
+ACC47C997E723194F9,Crest Group,Technology,Customer,48727599.09,9076,Netherlands,2025-09-28,2026-03-26,False
+ACC3DB8EBCD0E904A4,Prism Solutions,Technology,Customer,28916178.87,7700,Sweden,2026-01-13,2026-05-06,True
+ACCCC983D4ED604478,Vertex Ltd,Education,Prospect,6147313.47,1080,Canada,2024-05-22,2024-09-25,True
+ACC1F3435DF9DAA483,Apex Technologies,Healthcare,Prospect,40651532.78,4988,United States,2026-01-04,2026-03-09,True
+ACC6A65812D3B66436,Peak Ltd,Government,Partner,19328712.29,7263,Netherlands,2025-05-31,2025-10-29,False
+ACCD45DC503AF584E2,Apex Dynamics,Financial Services,Customer,47405714.92,3414,France,2025-02-06,2025-04-15,True
+ACC37BEB3C01894449,Peak Technologies,Government,Customer,4215711.01,53,Canada,2024-09-07,2025-01-01,True
+ACC38A2EDD99F164FF,Vertex Solutions,Manufacturing,Prospect,14761192.03,4642,Sweden,2025-07-25,2025-08-13,True
+ACCA9F5639063194A7,Peak Systems,Financial Services,Prospect,27455837.75,2451,Netherlands,2024-12-26,2025-02-01,True
+ACC6CB043B6B255496,Vertex Dynamics,Consulting,Prospect,46099030.18,7205,United States,2024-09-16,2025-01-14,True
+ACC01D9EDA38BB549E,Vertex Dynamics,Government,Prospect,24942863.36,1327,United Kingdom,2025-05-17,2025-09-05,True
+ACCD20E751417364CA,Vertex Solutions,Financial Services,Customer,11831758.58,9434,United Kingdom,2025-12-09,2026-06-23,True
+ACC613FBBEE12A14BB,Apex Ltd,Healthcare,Prospect,23789790.75,7255,Netherlands,2024-12-31,2025-02-16,False
+ACC366F90AE2AEC4DA,Prism Solutions,Education,Customer,17724072.29,5470,Australia,2025-06-20,2025-12-09,True
+ACCF66052FF8DEB41B,Orbit Systems,Education,Customer,14766780.87,6571,United Kingdom,2024-09-11,2025-01-06,True
+ACC359A7AC41274494,Orbit Solutions,Media,Customer,43313073.91,28,Sweden,2024-12-14,2025-03-30,True

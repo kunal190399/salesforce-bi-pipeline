@@ -1,0 +1,72 @@
+version: 2
+
+models:
+  - name: stg_accounts
+    description: "Staged and cleaned Salesforce Account records"
+    columns:
+      - name: account_id
+        description: "Unique Salesforce Account identifier"
+        tests:
+          - unique
+          - not_null
+      - name: account_name
+        tests:
+          - not_null
+      - name: industry
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['Technology', 'Financial Services', 'Healthcare', 'Manufacturing',
+                       'Retail', 'Energy', 'Media', 'Education', 'Government', 'Consulting']
+      - name: is_active
+        tests:
+          - not_null
+
+  - name: stg_opportunities
+    description: "Staged Salesforce Opportunity records with derived fields"
+    columns:
+      - name: opportunity_id
+        tests:
+          - unique
+          - not_null
+      - name: account_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_accounts')
+              field: account_id
+      - name: stage_name
+        tests:
+          - not_null
+          - accepted_values:
+              values:
+                - 'Prospecting'
+                - 'Qualification'
+                - 'Needs Analysis'
+                - 'Proposal/Price Quote'
+                - 'Negotiation/Review'
+                - 'Closed Won'
+                - 'Closed Lost'
+      - name: amount
+        tests:
+          - not_null
+      - name: probability
+        tests:
+          - not_null
+      - name: stage_category
+        tests:
+          - accepted_values:
+              values: ['Open', 'Won', 'Lost']
+
+  - name: fct_pipeline_summary
+    description: "Revenue pipeline fact table aggregated by stage for BI dashboards"
+    columns:
+      - name: stage_name
+        tests:
+          - not_null
+      - name: total_amount
+        tests:
+          - not_null
+      - name: opportunity_count
+        tests:
+          - not_null

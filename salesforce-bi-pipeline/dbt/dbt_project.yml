@@ -1,0 +1,23 @@
+name: 'salesforce_bi'
+version: '1.0.0'
+config-version: 2
+
+profile: 'salesforce_bi'
+
+model-paths: ["models"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+macro-paths: ["macros"]
+docs-paths: ["docs"]
+
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  salesforce_bi:
+    staging:
+      +materialized: view
+      +schema: staging
+    marts:
+      +materialized: table
+      +schema: marts

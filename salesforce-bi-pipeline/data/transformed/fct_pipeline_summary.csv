@@ -1,0 +1,8 @@
+stage_name,record_count,total_amount,avg_amount,avg_probability,total_expected_revenue
+Closed Lost,37,4712135.82,127355.02,0.0,0.0
+Closed Won,34,5030937.86,147968.76,100.0,5030937.86
+Needs Analysis,26,3361752.52,129298.17,48.3,1634507.33
+Negotiation/Review,23,3217823.61,139905.37,51.9,1688575.3
+Proposal/Price Quote,21,2778819.35,132324.73,54.2,1563328.55
+Prospecting,29,3482972.84,120102.51,57.6,1949657.96
+Qualification,30,3681084.9,122702.83,58.3,2007563.72

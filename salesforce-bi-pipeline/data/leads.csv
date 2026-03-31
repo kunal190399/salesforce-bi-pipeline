@@ -1,0 +1,101 @@
+lead_id,first_name,last_name,company,title,lead_source,status,industry,country,is_converted,rating,created_date,last_modified_date
+LED7F8FA21F905B42C,Emma,Williams,Cloud Ltd,CFO,Cold Call,Open,Healthcare,Netherlands,False,Cold,2025-06-06,2025-07-30
+LEDE3C6F755DFCA47A,Anna,Johnson,Tech Group,Head of Analytics,Social Media,Working,Education,Sweden,False,Warm,2025-10-09,2025-12-23
+LED04E509A4B76B4DB,Sarah,Davis,Cloud Corp,CFO,Purchased List,Working,Media,France,False,Warm,2025-04-01,2025-05-06
+LED468F70721F2F490,David,Garcia,Smart Solutions,Data Manager,Cold Call,Working,Energy,United Kingdom,False,Hot,2025-09-12,2025-09-25
+LEDD587C7F8668F494,Anna,Smith,Tech Ltd,Operations Manager,Cold Call,Converted,Technology,Canada,True,Hot,2026-02-14,2026-05-14
+LED99AED24BB7D44D9,David,Williams,Cloud Corp,CEO,Trade Show,Unqualified,Financial Services,Australia,False,Cold,2025-06-06,2025-08-29
+LEDADCCA25962AD4B9,James,Miller,Cloud Ltd,CFO,Phone Inquiry,Working,Financial Services,United Kingdom,False,Hot,2025-06-23,2025-08-24
+LED47602CB8C5864C0,Michael,Taylor,Data Solutions,Operations Manager,Web,Working,Technology,Australia,False,Hot,2025-05-09,2025-07-03
+LEDB65DD8DF0D5F410,Michael,Davis,Tech Ltd,CFO,Phone Inquiry,Converted,Financial Services,United States,True,Warm,2026-03-21,2026-05-08
+LEDE3454E65C94B45E,Michael,Miller,Data Ltd,VP Engineering,Web,Open,Consulting,Germany,False,Warm,2025-08-31,2025-10-15
+LED3D4CD37B8C46458,Michael,Miller,Smart Group,IT Director,Phone Inquiry,Working,Financial Services,Germany,False,Hot,2025-07-18,2025-10-02
+LED9F76DB3C5EC6498,Laura,Miller,Cloud Ltd,IT Director,Trade Show,Open,Financial Services,France,False,Cold,2025-10-13,2025-12-29
+LEDBBBD07CA38C24F3,Sophie,Jones,Tech Inc,IT Director,Purchased List,Open,Media,Netherlands,False,Cold,2026-02-01,2026-02-08
+LED66FB91CCE1F7460,Anna,Miller,Tech Ltd,Operations Manager,Phone Inquiry,Unqualified,Government,United Kingdom,False,Warm,2025-07-31,2025-09-10
+LED43283A080FBA465,Chris,Taylor,Digital Inc,Data Manager,Cold Call,Converted,Financial Services,United Kingdom,True,Cold,2025-06-06,2025-06-15
+LED971520CA7895491,David,Brown,Tech Corp,CFO,Trade Show,Converted,Government,Canada,True,Warm,2025-04-07,2025-07-06
+LEDFFD259B6C6EF4FC,Sarah,Wilson,Smart Solutions,Data Manager,Trade Show,Working,Financial Services,Netherlands,False,Hot,2025-10-22,2025-12-27
+LED0CED7801C0984CC,Michael,Wilson,Cloud Group,VP Engineering,Trade Show,Open,Media,France,False,Hot,2025-07-13,2025-08-14
+LED491E1A6925704F4,Chris,Johnson,Digital Solutions,CTO,Trade Show,Open,Healthcare,United States,False,Hot,2025-05-14,2025-06-01
+LEDC3A6E0739984473,James,Williams,Digital Inc,Head of Analytics,Partner Referral,Open,Energy,Germany,False,Cold,2026-03-25,2026-04-29
+LED3325B14764F7411,James,Garcia,Digital Inc,VP Engineering,Trade Show,Working,Consulting,United States,False,Warm,2025-05-30,2025-07-28
+LED65FE14A59DDE442,Laura,Smith,Digital Solutions,Data Manager,Social Media,Converted,Healthcare,Netherlands,True,Hot,2025-12-17,2026-03-01
+LEDA3B9EB079C564F2,Sarah,Brown,Smart Corp,CTO,Web,Converted,Manufacturing,United Kingdom,True,Warm,2026-03-11,2026-04-27
+LED376AD36CF83A4F3,Michael,Williams,Tech Solutions,CFO,Purchased List,Open,Energy,France,False,Warm,2025-10-13,2025-11-23
+LED3B4F2E37565C4AF,Sarah,Taylor,Cloud Corp,CTO,Partner Referral,Unqualified,Manufacturing,United Kingdom,False,Warm,2025-08-16,2025-08-25
+LED01E88987D3434B9,David,Jones,Cloud Corp,Operations Manager,Web,Converted,Energy,France,True,Warm,2025-11-24,2026-02-05
+LEDB47CE29BB417442,Sophie,Brown,Digital Inc,Operations Manager,Purchased List,Working,Government,France,False,Hot,2025-09-02,2025-09-03
+LED69789252CAD948A,James,Brown,Smart Inc,CTO,Social Media,Working,Technology,Canada,False,Cold,2025-10-26,2025-12-05
+LED3A70D9C0155D43C,Emma,Wilson,Data Group,Operations Manager,Web,Working,Healthcare,Netherlands,False,Hot,2025-05-23,2025-05-29
+LEDBD1F8E3C2B954FD,Tom,Miller,Cloud Group,VP Engineering,Phone Inquiry,Open,Government,Germany,False,Cold,2025-07-27,2025-09-16
+LEDEFA325DF25904DC,Sophie,Taylor,Tech Group,Data Manager,Purchased List,Working,Retail,Netherlands,False,Warm,2025-05-08,2025-06-28
+LEDC89222AFA8084C6,Laura,Garcia,Digital Inc,IT Director,Phone Inquiry,Converted,Manufacturing,Germany,True,Cold,2026-03-24,2026-04-07
+LEDBD78E791ABA940A,Sarah,Williams,Digital Group,CEO,Email Campaign,Open,Financial Services,Australia,False,Hot,2025-06-18,2025-08-15
+LED96D7815D53EC4F2,Anna,Jones,Tech Corp,Data Manager,Trade Show,Open,Consulting,United Kingdom,False,Hot,2025-09-04,2025-10-16
+LED1483C326A41A415,Sarah,Brown,Cloud Group,CTO,Trade Show,Open,Retail,Germany,False,Hot,2025-06-14,2025-08-05
+LED61B76C86ACAF4E3,Tom,Wilson,Data Corp,Operations Manager,Phone Inquiry,Open,Healthcare,United States,False,Hot,2025-11-17,2025-11-25
+LED84DC63FA1C7C427,Michael,Brown,Digital Inc,VP Engineering,Trade Show,Converted,Financial Services,United Kingdom,True,Hot,2025-07-22,2025-08-17
+LEDCD75A05FD85F42F,Anna,Williams,Tech Inc,VP Engineering,Web,Converted,Education,United Kingdom,True,Hot,2026-02-24,2026-05-09
+LED2F5FB0E0A388413,Chris,Davis,Tech Group,CFO,Partner Referral,Working,Energy,France,False,Hot,2025-11-07,2025-12-13
+LED5A39DA03F7B048C,Anna,Williams,Tech Solutions,IT Director,Trade Show,Open,Education,Canada,False,Cold,2025-08-21,2025-10-22
+LEDE405527895AC4AF,Sarah,Jones,Digital Ltd,CFO,Purchased List,Working,Government,France,False,Cold,2025-05-01,2025-07-10
+LED4976A00190534AC,Chris,Garcia,Digital Solutions,Operations Manager,Social Media,Working,Consulting,Australia,False,Warm,2025-04-09,2025-05-14
+LED031FBC818E224B6,James,Garcia,Smart Ltd,CTO,Trade Show,Open,Technology,Sweden,False,Cold,2025-07-01,2025-08-16
+LEDA9A1B6FF4E1847C,Emma,Williams,Tech Ltd,IT Director,Trade Show,Working,Government,United Kingdom,False,Hot,2026-01-24,2026-04-08
+LED260A93C561FD4D9,Laura,Williams,Data Ltd,CEO,Social Media,Working,Consulting,United Kingdom,False,Cold,2025-10-15,2026-01-13
+LED004E4A18E129481,Sophie,Taylor,Data Solutions,IT Director,Cold Call,Working,Government,Netherlands,False,Hot,2025-09-27,2025-11-29
+LED36DF135F9C53457,Sarah,Smith,Data Solutions,IT Director,Web,Working,Government,Sweden,False,Hot,2025-04-19,2025-06-01
+LEDD9B3E411AF65466,Emma,Williams,Cloud Ltd,CEO,Web,Open,Technology,Germany,False,Cold,2026-02-08,2026-02-27
+LEDB0B5EAA360F8404,Tom,Garcia,Tech Inc,CFO,Phone Inquiry,Working,Energy,Netherlands,False,Warm,2025-05-26,2025-06-13
+LED820B27A4F93A429,Chris,Davis,Cloud Ltd,CEO,Purchased List,Working,Consulting,Germany,False,Warm,2025-06-19,2025-07-29
+LED4D0003CAAB634A2,David,Williams,Data Corp,CFO,Web,Working,Healthcare,Australia,False,Cold,2026-03-18,2026-04-16
+LED761769BACFB0452,Sophie,Johnson,Digital Ltd,CEO,Phone Inquiry,Converted,Manufacturing,Australia,True,Warm,2026-02-21,2026-03-15
+LED2D1E90F5244944A,Sarah,Garcia,Digital Corp,Head of Analytics,Purchased List,Converted,Manufacturing,United States,True,Warm,2026-02-19,2026-03-24
+LED98020D6DBEE44E4,James,Smith,Digital Group,CFO,Partner Referral,Open,Media,Sweden,False,Warm,2025-05-25,2025-07-09
+LEDB5ED7B84E2A441D,Chris,Johnson,Digital Solutions,IT Director,Partner Referral,Open,Education,United States,False,Hot,2026-01-04,2026-02-11
+LEDE5B3A6E1372C4E3,Laura,Jones,Tech Corp,CEO,Partner Referral,Working,Media,Germany,False,Cold,2025-04-10,2025-04-20
+LED80038F1183E5434,Sarah,Garcia,Smart Solutions,Operations Manager,Web,Open,Media,Germany,False,Cold,2026-01-05,2026-03-02
+LED58F8793577AC440,James,Johnson,Cloud Ltd,IT Director,Email Campaign,Working,Government,Netherlands,False,Cold,2025-06-19,2025-07-26
+LED7FC1D86E56DB458,Emma,Johnson,Tech Group,Operations Manager,Partner Referral,Unqualified,Technology,Australia,False,Hot,2025-08-30,2025-10-24
+LEDB3147C933ED7401,David,Taylor,Digital Ltd,VP Engineering,Web,Working,Manufacturing,Germany,False,Cold,2025-05-14,2025-06-21
+LED345C7C6DC2DC46B,Anna,Johnson,Cloud Group,Operations Manager,Cold Call,Working,Retail,United States,False,Cold,2025-05-11,2025-07-20
+LED54A89B17DB09459,Michael,Garcia,Digital Inc,Data Manager,Cold Call,Working,Technology,Netherlands,False,Warm,2025-10-15,2025-12-14
+LEDB926AEC9F7DF4EC,Emma,Jones,Smart Corp,Data Manager,Phone Inquiry,Working,Financial Services,Australia,False,Cold,2025-08-12,2025-10-04
+LED7F39B7ADB9B945A,Emma,Wilson,Tech Group,CFO,Cold Call,Working,Consulting,France,False,Warm,2026-01-26,2026-03-06
+LEDD8222A094A434BD,Chris,Smith,Smart Solutions,Data Manager,Phone Inquiry,Unqualified,Education,Germany,False,Hot,2025-05-10,2025-06-07
+LEDD73942EC4C314E5,Michael,Smith,Digital Corp,CFO,Purchased List,Working,Healthcare,Netherlands,False,Warm,2025-07-07,2025-07-16
+LED3A9F1BDEED454E6,Chris,Wilson,Digital Solutions,CEO,Trade Show,Unqualified,Government,Sweden,False,Hot,2025-05-14,2025-08-12
+LEDDF786C8586F542A,Sophie,Wilson,Digital Corp,CFO,Partner Referral,Unqualified,Healthcare,United States,False,Hot,2026-02-13,2026-04-27
+LED0C8E31FDDD34406,David,Wilson,Cloud Group,Head of Analytics,Email Campaign,Open,Education,Sweden,False,Hot,2025-05-21,2025-06-13
+LED3A16B41C5D8E449,Chris,Williams,Smart Solutions,CFO,Web,Open,Media,Australia,False,Cold,2025-08-19,2025-09-19
+LEDDD3B47F71E9A411,Anna,Jones,Cloud Corp,CEO,Trade Show,Open,Retail,Netherlands,False,Warm,2025-04-25,2025-07-24
+LEDBB8194DB22CE416,Sarah,Brown,Data Inc,Operations Manager,Social Media,Open,Retail,Canada,False,Cold,2026-03-16,2026-06-07
+LED193F563576BD444,Emma,Davis,Data Group,Operations Manager,Social Media,Open,Technology,Germany,False,Hot,2025-05-15,2025-06-24
+LED1319BA3455F641F,Tom,Miller,Data Solutions,CTO,Partner Referral,Converted,Manufacturing,France,True,Hot,2026-03-29,2026-04-30
+LED113FF2982F2A473,Anna,Smith,Cloud Ltd,Head of Analytics,Social Media,Open,Education,Canada,False,Cold,2025-04-16,2025-05-02
+LED17FB49E1D69D47C,James,Brown,Cloud Group,Operations Manager,Partner Referral,Working,Education,Australia,False,Warm,2026-03-14,2026-04-04
+LED3C3E9A50FBDA4D2,Sarah,Jones,Tech Group,CTO,Partner Referral,Converted,Consulting,France,True,Hot,2025-08-10,2025-11-01
+LED11E808A08876464,Emma,Jones,Digital Solutions,CTO,Web,Open,Education,Germany,False,Cold,2025-07-24,2025-08-16
+LED19FE166379A54F7,James,Brown,Cloud Solutions,Head of Analytics,Trade Show,Converted,Media,Canada,True,Warm,2026-02-01,2026-04-01
+LEDB89574B135D642A,Emma,Davis,Cloud Solutions,CFO,Phone Inquiry,Open,Technology,Australia,False,Cold,2025-08-07,2025-10-29
+LED6DCFC37C1765466,Sophie,Jones,Cloud Corp,Operations Manager,Phone Inquiry,Open,Energy,Netherlands,False,Cold,2026-01-29,2026-03-12
+LED9DFEB2D9DBB34F8,David,Jones,Data Ltd,IT Director,Web,Converted,Consulting,Canada,True,Cold,2025-08-19,2025-09-29
+LED97657C53D4EC44E,Michael,Smith,Digital Inc,Head of Analytics,Email Campaign,Working,Media,Canada,False,Cold,2026-03-14,2026-03-19
+LED91E3ED9B6A96471,Sophie,Brown,Cloud Ltd,Operations Manager,Social Media,Converted,Government,Netherlands,True,Hot,2026-01-23,2026-04-18
+LED07C071B6C50D492,Michael,Jones,Tech Group,Data Manager,Trade Show,Converted,Government,Germany,True,Cold,2026-01-10,2026-02-22
+LED965A96E4247740A,Sarah,Brown,Cloud Ltd,Head of Analytics,Email Campaign,Converted,Energy,Australia,True,Warm,2026-03-01,2026-05-15
+LEDD7EA2C936F6F496,Anna,Johnson,Digital Corp,VP Engineering,Cold Call,Open,Manufacturing,United States,False,Cold,2025-08-28,2025-10-16
+LEDBDCB082FED6440C,David,Miller,Tech Ltd,Data Manager,Purchased List,Open,Energy,Canada,False,Cold,2025-12-27,2026-02-24
+LEDDA3E2F576ABC473,Laura,Williams,Tech Group,CEO,Partner Referral,Converted,Energy,United Kingdom,True,Hot,2025-06-12,2025-08-09
+LED2F38E108664D446,Emma,Williams,Smart Ltd,Operations Manager,Phone Inquiry,Converted,Healthcare,Canada,True,Cold,2025-08-18,2025-10-12
+LED33F560221F4B49A,Chris,Davis,Digital Corp,CTO,Purchased List,Unqualified,Energy,United Kingdom,False,Warm,2025-10-23,2025-12-30
+LED38E157C606A342F,James,Smith,Data Ltd,CEO,Trade Show,Working,Healthcare,United States,False,Warm,2025-07-06,2025-09-09
+LEDBAB45C20CF40426,David,Williams,Tech Corp,Head of Analytics,Trade Show,Working,Education,Australia,False,Warm,2026-01-26,2026-04-24
+LEDDB283476B01A487,Laura,Davis,Cloud Ltd,Data Manager,Email Campaign,Converted,Technology,France,True,Hot,2025-06-07,2025-06-24
+LED2C68EB1E475A4B9,James,Taylor,Smart Ltd,VP Engineering,Social Media,Working,Technology,Canada,False,Cold,2025-07-17,2025-08-19
+LEDF2BCE5C424EE488,Sophie,Smith,Smart Corp,VP Engineering,Web,Unqualified,Technology,United States,False,Warm,2025-12-29,2026-02-24
+LED5F34CD112FBC41E,Sarah,Wilson,Cloud Group,Data Manager,Purchased List,Converted,Technology,Netherlands,True,Warm,2025-10-11,2026-01-04
+LEDA0C293D456A0458,Tom,Jones,Smart Solutions,Data Manager,Email Campaign,Working,Financial Services,United States,False,Warm,2025-05-21,2025-06-05
+LEDF5392C0EE1D44EF,Anna,Brown,Smart Ltd,Head of Analytics,Purchased List,Converted,Energy,Canada,True,Warm,2025-05-24,2025-06-14
+LEDC8EA89C1FE854E9,Tom,Davis,Data Group,CEO,Purchased List,Converted,Technology,United Kingdom,True,Cold,2025-04-20,2025-05-02
